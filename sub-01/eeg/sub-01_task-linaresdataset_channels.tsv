@@ -1,0 +1,6 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Time (s)	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+O2Hb	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+HHb	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+tHb	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+DiffHb	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
