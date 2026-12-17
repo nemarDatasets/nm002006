@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Beltrame, Thomas": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.7396085.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002006",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002006",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Linares_Dataset (Beltrame et al., 2018)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "336 KB (4 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of the Linares_Dataset originally deposited on figshare by Beltrame and colleagues (2018). It contains a single subject with roughly 45 seconds of recording time, as determined from file headers. The data were redistributed under a CC-BY-4.0 license as a public open-access archival dataset.",
+  "keywords": [
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "open-access dataset"
+    },
+    {
+      "term": "archival data"
+    }
+  ],
+  "source_hash": "e1ad3d8c174cd3337d5851dc836132e3ac72d2153c823e632f1893cc2f78067e"
+}
