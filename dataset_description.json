@@ -20,8 +20,13 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.7396085.v1",
+    "https://doi.org/10.1007/s10103-019-02861-x"
+  ],
+  "HowToAcknowledge": "Please cite Beltrame, T. (10.6084/m9.figshare.7396085.v1) and Linares, S. N., Beltrame, T., Ferraresi, C., Galdino, G. A. T., & Catai, A. M. (2020), Lasers in Medical Science, doi:10.1007/s10103-019-02861-x.",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: redistributed public open-access archival dataset (10.6084/m9.figshare.7396085.v1); upstream deposit and associated documentation do not report a specific ethics committee protocol identifier"
+    "The study was approved by the Research Ethics Committee of the Federal University of Sao Carlos (UFSCar), Sao Carlos, SP, Brazil (Plataforma Brasil CAAE: 80989017.6.0000.5504; ReBEC registration: RBR-6vgmtb), and participants provided written informed consent (Linares et al., Lasers Med Sci 2020, doi:10.1007/s10103-019-02861-x)."
   ]
 }
