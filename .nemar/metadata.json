@@ -1,9 +1,32 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Linares_Dataset (Beltrame et al., 2018)",
+  "description": "A single-participant near-infrared spectroscopy (NIRS) recording of local hemoglobin concentration changes, collected in a study of photobiomodulation in humans. The recording lasts about 45 seconds at 250 Hz and includes O2Hb, HHb, tHb and DiffHb traces. The traces were packaged as BrainVision files and typed as EEG channels in this BIDS conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Beltrame, Thomas": {}
+    "Beltrame, Thomas": {
+      "orcid": "0000-0001-6568-0869"
+    }
   },
+  "keywords": [
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "photobiomodulation"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "oxyhemoglobin"
+    },
+    {
+      "term": "BrainVision"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.7396085.v1",
@@ -19,16 +42,18 @@
       "identifier": "https://nemar.org/dataset/nm002006",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1007/s10103-019-02861-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Linares_Dataset (Beltrame et al., 2018)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "336 KB (4 files)"
   ],
@@ -41,17 +66,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS-formatted conversion of the Linares_Dataset originally deposited on figshare by Beltrame and colleagues (2018). It contains a single subject with roughly 45 seconds of recording time, as determined from file headers. The data were redistributed under a CC-BY-4.0 license as a public open-access archival dataset.",
-  "keywords": [
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "open-access dataset"
-    },
-    {
-      "term": "archival data"
-    }
-  ],
-  "source_hash": "e1ad3d8c174cd3337d5851dc836132e3ac72d2153c823e632f1893cc2f78067e"
+  "methods_description": "Hemoglobin traces (O2Hb, HHb, tHb, DiffHb) measured by near-infrared spectroscopy were sampled at 250 Hz and stored as one continuous BrainVision recording. The study was approved by the Federal University of Sao Carlos ethics committee, and participants gave written informed consent.",
+  "source_hash": "e27fd1b5bc96af271be96c9714c543863a256c161686512b28c49a8f60edd256"
 }
