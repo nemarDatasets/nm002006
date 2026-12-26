@@ -29,3 +29,11 @@ Study 1, section 4.2, pp. 50–51 of the thesis, states in Portuguese
 ## Quality control and earlier conversion
 
 The NeuralReport under `derivatives/neuralreport/` covers the 12 SNIRF files and their two primary channels. The earlier BrainVision export joined participants and treated elapsed time as a voltage. Its files are retained under `sourcedata/legacy/` for preservation only. Disregard its EEG labels, device metadata, units and sampling rate. It adds no participants or recording time.
+
+## Directory layout
+
+- `participants.tsv` and `participants.json` define the 12 participant labels.
+- `sub-*/nirs/` contains one SNIRF recording, its acquisition JSON, a channels table and an events table per participant.
+- The three root `task-photobiomodulation_*.json` files describe shared fields and event labels.
+- `derivatives/neuralreport/` contains the HTML report, summary JSON, derivative description and README.
+- `sourcedata/legacy/` contains the superseded BrainVision files, channel and scan tables and a corrected sidecar. BrainVision was an export format. The instrument was the Artinis Oxymon System.
