@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002006-blue)](https://doi.org/10.82901/nemar.nm002006)
+
 # Linares_Dataset (Beltrame et al., 2018)
 
 This derivative contains forearm muscle near-infrared spectroscopy (NIRS) from 12 healthy participants during photobiomodulation. The measurements describe local oxygenation over the flexor carpi ulnaris. They have no EEG reference and do not measure brain activity.
