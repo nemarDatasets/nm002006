@@ -2,9 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linares_Dataset (Beltrame et al., 2018)",
-  "description": "A single-participant near-infrared spectroscopy (NIRS) recording of local hemoglobin concentration changes, collected in a study of photobiomodulation in humans. The recording lasts about 45 seconds at 250 Hz and includes O2Hb, HHb, tHb and DiffHb traces. The traces were packaged as BrainVision files and typed as EEG channels in this BIDS conversion.",
+  "description": "This dataset is a SNIRF derivative of forearm muscle near-infrared spectroscopy recordings from 12 healthy participants undergoing photobiomodulation with LED exposures. It contains oxygenated and deoxygenated hemoglobin concentration traces over the flexor carpi ulnaris at 1 Hz, with events marking placebo, pre/post, and four 40-second LED interventions. The data were converted from the original figshare CSV deposit (Beltrame, 2018) into per-participant SNIRF files. The associated study is Linares, Beltrame, Ferraresi, Galdino and Catai (2020), Lasers in Medical Science; the study authors are credited through that publication, and the listed dataset author is the depositor of the source data.",
+  "methods_description": "Continuous-wave NIRS was acquired with an Artinis Oxymon system at 10 Hz using 762 and 844 nm light, exported at 1 Hz by linear interpolation, and averaged across 30 and 35 mm source-detector separations. Signals include O2Hb, HHb, tHb and DiffHb in micromoles per litre. Events were derived by grouping consecutive rows with identical comment labels.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Beltrame, Thomas": {
       "orcid": "0000-0001-6568-0869"
@@ -18,13 +19,25 @@
       "term": "photobiomodulation"
     },
     {
+      "term": "skeletal muscle"
+    },
+    {
       "term": "hemoglobin concentration"
     },
     {
-      "term": "oxyhemoglobin"
+      "term": "SNIRF"
     },
     {
-      "term": "BrainVision"
+      "term": "oxygenation"
+    },
+    {
+      "term": "LED therapy"
+    },
+    {
+      "term": "flexor carpi ulnaris"
+    },
+    {
+      "term": "forearm"
     }
   ],
   "related_identifiers": [
@@ -50,9 +63,9 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
-    "eeg"
+    "nirs"
   ],
   "sizes": [
     "336 KB (4 files)"
@@ -62,10 +75,10 @@
     ".html",
     ".json",
     ".md",
+    ".snirf",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "methods_description": "Hemoglobin traces (O2Hb, HHb, tHb, DiffHb) measured by near-infrared spectroscopy were sampled at 250 Hz and stored as one continuous BrainVision recording. The study was approved by the Federal University of Sao Carlos ethics committee, and participants gave written informed consent.",
-  "source_hash": "e27fd1b5bc96af271be96c9714c543863a256c161686512b28c49a8f60edd256"
+  "source_hash": "1d50a1698bf0597d6f3d104f44c03cc2890df1d004da3293153266bb03f08cd1"
 }
