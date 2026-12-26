@@ -1,47 +1,31 @@
 # Linares_Dataset (Beltrame et al., 2018)
 
-Source: https://doi.org/10.6084/m9.figshare.7396085.v1 (DOI 10.6084/m9.figshare.7396085.v1). The associated publication is Linares, S. N., Beltrame, T., Ferraresi, C., Galdino, G. A. T., & Catai, A. M., “Photobiomodulation effect on local hemoglobin concentration assessed by near-infrared spectroscopy in humans,” *Lasers in Medical Science* (2020), https://doi.org/10.1007/s10103-019-02861-x.
+This derivative contains forearm muscle near-infrared spectroscopy (NIRS) from 12 healthy participants during photobiomodulation. The measurements describe local oxygenation over the flexor carpi ulnaris. They have no EEG reference and do not measure brain activity.
 
-This BIDS dataset contains 1 participant (`sub-01`), no `ses-*` directories (0 sessions), and 1 continuous BrainVision recording: `sub-01_task-linaresdataset_eeg.vhdr`. Its duration is 45.488 seconds (0.0126 hours), sampled at exactly 250.0 Hz. The recording has 5 channels: `Time (s)`, `O2Hb`, `HHb`, `tHb`, and `DiffHb`. The tabular `Time (s)`, `O2Hb`, and `HHb` NIRS traces (as well as the two total/difference hemoglobin traces) were packaged into BrainVision `eeg` containers during this conversion; the BIDS channel type is therefore `EEG` for all five packaged channels.
+## Source
 
-The recording metadata reports `PowerLineFrequency: n/a` and `SoftwareFilters: n/a`. There are no `*_events.tsv` files because the source recording has no event-marker table or event annotations; it is represented as one continuous recording.
+Thomas Beltrame, *Linares_Dataset*, Figshare version 1, DOI 10.6084/m9.figshare.7396085.v1, https://doi.org/10.6084/m9.figshare.7396085.v1. The [versioned DataCite record](https://api.datacite.org/dois/10.6084/m9.figshare.7396085.v1) specifies CC-BY-4.0. See LICENSE for the terms.
 
-`participants.tsv` contains the single anonymized participant, with unavailable demographic fields recorded as `n/a`. `sub-01/sub-01_scans.tsv` records the BrainVision header and uses `acq_time: n/a` because acquisition time is anonymized. The dataset is licensed under CC-BY-4.0; the repository `LICENSE` contains the official NEMAR publication text.
+The study is [Linares et al. (2020)](https://doi.org/10.1007/s10103-019-02861-x). Chapter 4 of the [first author's thesis](https://hdl.handle.net/20.500.14289/14362) identifies the paper by DOI and provides its Portuguese text with additional methods. Only Study 1 is represented here.
+
+## Scope and processing
+
+The sole source file, `Linares_Dataset.csv`, contributes all 11,373 rows. Each participant has one continuous SNIRF file at 1 Hz. Elapsed seconds define the time axis independently for each series. The combined sample duration is 11,373 seconds (3.1592 hours). The CSV itself and the original participant identifiers are omitted.
+
+The Artinis Medical Systems Oxymon System acquired continuous-wave NIRS at 10 Hz using 762 and 844 nm light. The authors exported at 1 Hz by linear interpolation and averaged the measurements at 30 and 35 mm. The deposit provides neither the raw intensities nor separate traces for each distance.
+
+Each SNIRF data block contains O2Hb (HbO) and HHb (HbR) in micromoles per litre. The two auxiliary arrays preserve the supplied tHb (sum) and DiffHb (difference) with their original rounding. The two channel rows describe the primary signals. Each combines both wavelengths. S1 and D1 represent one virtual pair for the average. Their local coordinates encode only the mean separation of 32.5 mm and have no anatomical interpretation. The epoch timestamp is a fixed anonymization placeholder.
+
+## Task and events
+
+`task-photobiomodulation` covers placebo and four 40-second LED exposures. Each events table groups consecutive rows with the same nonempty Comments value. PRE and POST mark periods before and after exposure, POST/PRE spans the interval between placebo and the first intervention, PLACEBO marks sham exposure, and INTERVENTION_01 through INTERVENTION_04 identify successive LED exposures. The 65 samples with empty comments remain in the signals without an event label.
 
 ## Ethics
 
-The study was approved by the Research Ethics Committee of the Federal University of Sao Carlos (UFSCar), Sao Carlos, SP, Brazil (Plataforma Brasil CAAE: 80989017.6.0000.5504; ReBEC registration: RBR-6vgmtb), and participants provided written informed consent (Linares et al., *Lasers Med Sci* 2020, doi:10.1007/s10103-019-02861-x).
+Study 1, section 4.2, pp. 50–51 of the thesis, states in Portuguese
 
-## Quality control
+> Os dados foram coletados em setembro de 2017 e foi realizado de acordo com os princípios da Declaração de Helsinque (1964), aprovado pelo Comitê de Ética em Pesquisa em Seres Humanos da Universidade Federal de São Carlos, São Carlos, SP , Brasil, sob número de protocolo 13573013.1.0000.5504 e realizado de acordo com as normas que regulamentam as pesquisas envolvendo seres humanos (Resolução 466 de 2012, Conselho Nacional de Saúde). Após concordarem em participar do estudo, todos os participantes assinaram um termo de consentimento livre e esclarecido.
 
-`derivatives/neuralreport/` contains four files: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. The report summarizes 1 analyzed subject, 1/1 recording loaded, 0.0126 hours, 250.0 Hz, and 5 channels, with no worker-specific tags.
+## Quality control and earlier conversion
 
-## Directory layout
-
-```text
-.
-├── .bidsignore
-├── .gitignore
-├── .nemar/
-│   └── metadata.json
-├── CHANGES
-├── LICENSE
-├── README.md
-├── dataset_description.json
-├── derivatives/
-│   └── neuralreport/
-│       ├── README.md
-│       ├── dataset_description.json
-│       ├── report.html
-│       └── summary.json
-├── participants.json
-├── participants.tsv
-└── sub-01/
-    ├── eeg/
-    │   ├── sub-01_task-linaresdataset_channels.tsv
-    │   ├── sub-01_task-linaresdataset_eeg.eeg
-    │   ├── sub-01_task-linaresdataset_eeg.json
-    │   ├── sub-01_task-linaresdataset_eeg.vhdr
-    │   └── sub-01_task-linaresdataset_eeg.vmrk
-    └── sub-01_scans.tsv
-```
+The NeuralReport under `derivatives/neuralreport/` covers the 12 SNIRF files and their two primary channels. The earlier BrainVision export joined participants and treated elapsed time as a voltage. Its files are retained under `sourcedata/legacy/` for preservation only. Disregard its EEG labels, device metadata, units and sampling rate. It adds no participants or recording time.

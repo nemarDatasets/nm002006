@@ -1,15 +1,15 @@
 {
   "Name": "Linares_Dataset (Beltrame et al., 2018)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Beltrame, Thomas"
   ],
   "GeneratedBy": [
     {
-      "Name": "MNE-BIDS",
-      "Version": "0.21.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "Name": "Linares CSV to SNIRF",
+      "Version": "1.0.0",
+      "Description": "Split the 1 Hz concentration traces by participant and encode contiguous comment intervals as events."
     }
   ],
   "License": "CC-BY-4.0",
@@ -22,11 +22,12 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.7396085.v1",
-    "https://doi.org/10.1007/s10103-019-02861-x"
+    "https://doi.org/10.1007/s10103-019-02861-x",
+    "https://hdl.handle.net/20.500.14289/14362"
   ],
   "HowToAcknowledge": "Please cite Beltrame, T. (10.6084/m9.figshare.7396085.v1) and Linares, S. N., Beltrame, T., Ferraresi, C., Galdino, G. A. T., & Catai, A. M. (2020), Lasers in Medical Science, doi:10.1007/s10103-019-02861-x.",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
-    "The study was approved by the Research Ethics Committee of the Federal University of Sao Carlos (UFSCar), Sao Carlos, SP, Brazil (Plataforma Brasil CAAE: 80989017.6.0000.5504; ReBEC registration: RBR-6vgmtb), and participants provided written informed consent (Linares et al., Lasers Med Sci 2020, doi:10.1007/s10103-019-02861-x)."
+    "Os dados foram coletados em setembro de 2017 e foi realizado de acordo com os princípios da Declaração de Helsinque (1964), aprovado pelo Comitê de Ética em Pesquisa em Seres Humanos da Universidade Federal de São Carlos, São Carlos, SP , Brasil, sob número de protocolo 13573013.1.0000.5504 e realizado de acordo com as normas que regulamentam as pesquisas envolvendo seres humanos (Resolução 466 de 2012, Conselho Nacional de Saúde). Após concordarem em participar do estudo, todos os participantes assinaram um termo de consentimento livre e esclarecido."
   ]
 }

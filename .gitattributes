@@ -1,0 +1,5 @@
+* annex.largefiles=nothing
+*.snirf annex.largefiles=nothing
+sourcedata/legacy/**/*.eeg annex.largefiles=anything
+sourcedata/legacy/**/*.vhdr annex.largefiles=anything
+derivatives/neuralreport/** annex.largefiles=nothing

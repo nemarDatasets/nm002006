@@ -1,0 +1,14 @@
+{
+  "TaskName": "photobiomodulation",
+  "TaskDescription": "Forearm placebo and four LED exposures over the flexor carpi ulnaris.",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "Oxymon System",
+  "SamplingFrequency": 1,
+  "RecordingDuration": 935,
+  "NIRSChannelCount": 2,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "NIRSPlacementScheme": "One virtual pair representing the mean of the 30 and 35 mm forearm measurements.",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous"
+}

@@ -1,4 +1,6 @@
+1.0.2	2026-12-26
+	- Rebuilt 12 forearm NIRS series from Figshare 10.6084/m9.figshare.7396085.v1. Corrected timing, modality, participant count, task intervals and ethics source. Preserved the superseded BrainVision export separately and regenerated NeuralReport.
 1.0.1	2026-12-20
 	- Documentation and metadata cure: verified ethics approval, official license, and exact repository inventory.
 1.0.0	2026-12-17
-  - Initial NEMAR release: Linares_Dataset (Beltrame et al., 2018)
+	- Initial NEMAR release: Linares_Dataset (Beltrame et al., 2018)

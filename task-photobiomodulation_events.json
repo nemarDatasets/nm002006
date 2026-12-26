@@ -1,0 +1,16 @@
+{
+  "trial_type": {
+    "Description": "Contiguous interval with this Comments label in the source CSV.",
+    "Levels": {
+      "PRE": "Pre-exposure period",
+      "POST": "Post-exposure period",
+      "POST/PRE": "Combined post-placebo and pre-intervention period",
+      "PLACEBO": "Placebo exposure",
+      "INTERVENTION_01": "LED exposure 1",
+      "INTERVENTION_02": "LED exposure 2",
+      "INTERVENTION_03": "LED exposure 3",
+      "INTERVENTION_04": "LED exposure 4"
+    }
+  },
+  "Description": "Labelled intervals from the original Comments column."
+}
