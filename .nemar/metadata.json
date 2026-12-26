@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linares_Dataset (Beltrame et al., 2018)",
-  "description": "This derivative dataset provides forearm muscle near-infrared spectroscopy (NIRS) recordings from 12 healthy participants undergoing photobiomodulation with LED exposures. Signals comprise oxygenated and deoxygenated hemoglobin concentrations over the flexor carpi ulnaris, converted to SNIRF at 1 Hz. Events mark pre, post, placebo and four successive LED intervention periods.",
-  "methods_description": "Continuous-wave NIRS was acquired with an Artinis Oxymon System at 10 Hz using 762 and 844 nm light, exported at 1 Hz by linear interpolation, and averaged over 30 and 35 mm source-detector separations. The task comprised a placebo and four 40-second LED exposures. Event tables were derived from contiguous comment intervals.",
+  "description": "This derivative dataset contains forearm muscle near-infrared spectroscopy (NIRS) recordings from 12 healthy participants during photobiomodulation with LED exposures. Oxy- and deoxyhemoglobin concentration traces at 1 Hz were measured over the flexor carpi ulnaris and converted to SNIRF with events marking placebo and four LED interventions. The data are not brain recordings; they describe local muscle oxygenation.",
+  "methods_description": "Continuous-wave NIRS was acquired with an Artinis Oxymon System at 10 Hz using 762 and 844 nm light, then exported at 1 Hz by linear interpolation and averaged across 30 and 35 mm source-detector separations. Each participant received a placebo and four 40-second LED exposures, encoded as events from the comment intervals.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,10 +13,13 @@
   },
   "keywords": [
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "fNIRS"
+      "term": "NIRS"
     },
     {
       "term": "photobiomodulation"
@@ -25,13 +28,10 @@
       "term": "muscle oxygenation"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "skeletal muscle"
     }
   ],
   "related_identifiers": [
@@ -62,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "336 KB (4 files)"
+    "223 KB (3 files)"
   ],
   "formats": [
     ".eeg",
@@ -72,7 +72,8 @@
     ".snirf",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "828a712f12bb7fbd9ad567875e05ef3073abc5606238bcd5de60297c9e9f48bc"
+  "source_hash": "146b73a0060bde8ce445424bf80992759d22186842519a30804bed213fbba062"
 }
