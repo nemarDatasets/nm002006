@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linares_Dataset (Beltrame et al., 2018)",
-  "description": "This dataset is a SNIRF derivative of forearm muscle near-infrared spectroscopy recordings from 12 healthy participants undergoing photobiomodulation with LED exposures. It contains oxygenated and deoxygenated hemoglobin concentration traces over the flexor carpi ulnaris at 1 Hz, with events marking placebo, pre/post, and four 40-second LED interventions. The data were converted from the original figshare CSV deposit (Beltrame, 2018) into per-participant SNIRF files. The associated study is Linares, Beltrame, Ferraresi, Galdino and Catai (2020), Lasers in Medical Science; the study authors are credited through that publication, and the listed dataset author is the depositor of the source data.",
-  "methods_description": "Continuous-wave NIRS was acquired with an Artinis Oxymon system at 10 Hz using 762 and 844 nm light, exported at 1 Hz by linear interpolation, and averaged across 30 and 35 mm source-detector separations. Signals include O2Hb, HHb, tHb and DiffHb in micromoles per litre. Events were derived by grouping consecutive rows with identical comment labels.",
+  "description": "This derivative dataset provides forearm muscle near-infrared spectroscopy (NIRS) recordings from 12 healthy participants undergoing photobiomodulation with LED exposures. Signals comprise oxygenated and deoxygenated hemoglobin concentrations over the flexor carpi ulnaris, converted to SNIRF at 1 Hz. Events mark pre, post, placebo and four successive LED intervention periods.",
+  "methods_description": "Continuous-wave NIRS was acquired with an Artinis Oxymon System at 10 Hz using 762 and 844 nm light, exported at 1 Hz by linear interpolation, and averaged over 30 and 35 mm source-detector separations. The task comprised a placebo and four 40-second LED exposures. Event tables were derived from contiguous comment intervals.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,28 +16,22 @@
       "term": "near-infrared spectroscopy"
     },
     {
+      "term": "fNIRS"
+    },
+    {
       "term": "photobiomodulation"
     },
     {
-      "term": "skeletal muscle"
+      "term": "muscle oxygenation"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
       "term": "SNIRF"
     },
     {
-      "term": "oxygenation"
-    },
-    {
-      "term": "LED therapy"
-    },
-    {
-      "term": "flexor carpi ulnaris"
-    },
-    {
-      "term": "forearm"
+      "term": "skeletal muscle"
     }
   ],
   "related_identifiers": [
@@ -80,5 +74,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "1d50a1698bf0597d6f3d104f44c03cc2890df1d004da3293153266bb03f08cd1"
+  "source_hash": "828a712f12bb7fbd9ad567875e05ef3073abc5606238bcd5de60297c9e9f48bc"
 }
